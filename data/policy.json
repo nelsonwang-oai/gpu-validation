@@ -1,0 +1,8 @@
+{
+  "id": "GPU-REL-10",
+  "rule": "Every required test must have exactly one PASS result.",
+  "required": [
+    "DRV-001", "DIS-002", "GFX-003", "GFX-004", "MED-005",
+    "MEM-006", "CMP-007", "DIS-008", "PM-009", "PM-010"
+  ]
+}

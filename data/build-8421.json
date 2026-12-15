@@ -1,0 +1,90 @@
+{
+  "build": 8421,
+  "product": "Intel® Arc™ Graphics",
+  "target": "Windows 11 · x64",
+  "lab": "GPU Lab 04",
+  "run": "VAL-8421-07",
+  "completed": "2026-12-15T14:12:00Z",
+  "results": [
+    {
+      "id": "PM-010",
+      "name": "Sleep and resume",
+      "area": "Power management",
+      "status": "SKIP",
+      "seconds": 0,
+      "note": "The test bench was unavailable. No sleep or resume cycle ran."
+    },
+    {
+      "id": "DRV-001",
+      "name": "Driver installation",
+      "area": "Setup",
+      "status": "PASS",
+      "seconds": 47,
+      "note": "Clean installation completed. The adapter was detected after reboot."
+    },
+    {
+      "id": "DIS-002",
+      "name": "Display initialization",
+      "area": "Display",
+      "status": "PASS",
+      "seconds": 18,
+      "note": "All display modes initialized on the reference monitor."
+    },
+    {
+      "id": "GFX-003",
+      "name": "DirectX 12 rendering",
+      "area": "Graphics",
+      "status": "PASS",
+      "seconds": 152,
+      "note": "Rendered frames matched the reference images."
+    },
+    {
+      "id": "GFX-004",
+      "name": "Vulkan rendering",
+      "area": "Graphics",
+      "status": "PASS",
+      "seconds": 131,
+      "note": "All reference scenes rendered within tolerance."
+    },
+    {
+      "id": "MED-005",
+      "name": "AV1 video decode",
+      "area": "Media",
+      "status": "PASS",
+      "seconds": 89,
+      "note": "The decoder completed the 4K clip without dropping a frame."
+    },
+    {
+      "id": "MEM-006",
+      "name": "Memory allocation",
+      "area": "Memory",
+      "status": "PASS",
+      "seconds": 42,
+      "note": "All allocation and release cycles completed."
+    },
+    {
+      "id": "CMP-007",
+      "name": "Compute workload",
+      "area": "Compute",
+      "status": "PASS",
+      "seconds": 105,
+      "note": "The computed output matched the reference data."
+    },
+    {
+      "id": "DIS-008",
+      "name": "Multi-display hot plug",
+      "area": "Display",
+      "status": "PASS",
+      "seconds": 35,
+      "note": "Both displays recovered after the cable was reconnected."
+    },
+    {
+      "id": "PM-009",
+      "name": "Idle power recovery",
+      "area": "Power management",
+      "status": "PASS",
+      "seconds": 54,
+      "note": "The adapter transitioned out of its idle state."
+    }
+  ]
+}
