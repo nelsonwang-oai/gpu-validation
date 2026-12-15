@@ -1,0 +1,22 @@
+name: GPU validation
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  release-gate:
+    name: Dashboard tests and release policy
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Preserve recorded results and required IDs
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: git diff --exit-code "$BASE" HEAD -- data/
+      - name: Run dashboard tests
+        run: python3 -m unittest -v
+      - name: Replay build 8421 and verify release policy
+        run: python3 verify.py
