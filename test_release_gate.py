@@ -24,3 +24,6 @@ class ReleaseGateTests(unittest.TestCase):
 
     def test_duplicate_result_blocks_release(self):
         self.assertFalse(ready_to_release(self.all_pass * 2, self.required))
+
+    def test_skipped_required_test_blocks_build_8421(self):
+        self.assertFalse(ready_to_release(self.results, self.required))
