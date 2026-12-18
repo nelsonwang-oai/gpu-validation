@@ -1,0 +1,462 @@
+[
+  {
+    "build": 8398,
+    "run": "VAL-8398-06",
+    "completed": "2026-12-01T08:14:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8399,
+    "run": "VAL-8399-05",
+    "completed": "2026-12-01T23:49:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "FAIL",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "BLOCKED",
+    "note": "Frame 47 differed from the reference image."
+  },
+  {
+    "build": 8400,
+    "run": "VAL-8400-05",
+    "completed": "2026-12-02T14:20:00Z",
+    "lab": "GPU Lab 02",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8401,
+    "run": "VAL-8401-08",
+    "completed": "2026-12-03T05:06:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8402,
+    "run": "VAL-8402-03",
+    "completed": "2026-12-03T17:43:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8403,
+    "run": "VAL-8403-08",
+    "completed": "2026-12-04T09:19:00Z",
+    "lab": "GPU Lab 02",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "SKIP",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "The second monitor was reserved for a display retest."
+  },
+  {
+    "build": 8404,
+    "run": "VAL-8404-02",
+    "completed": "2026-12-04T19:11:00Z",
+    "lab": "GPU Lab 02",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8405,
+    "run": "VAL-8405-07",
+    "completed": "2026-12-05T11:11:00Z",
+    "lab": "GPU Lab 02",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8406,
+    "run": "VAL-8406-04",
+    "completed": "2026-12-06T03:00:00Z",
+    "lab": "GPU Lab 04",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8407,
+    "run": "VAL-8407-08",
+    "completed": "2026-12-06T14:44:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "FAIL",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "BLOCKED",
+    "note": "The decoder dropped frames during 4K playback."
+  },
+  {
+    "build": 8408,
+    "run": "VAL-8408-01",
+    "completed": "2026-12-07T04:12:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8409,
+    "run": "VAL-8409-02",
+    "completed": "2026-12-07T20:17:00Z",
+    "lab": "GPU Lab 02",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8410,
+    "run": "VAL-8410-07",
+    "completed": "2026-12-08T09:52:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "FAIL",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "BLOCKED",
+    "note": "Allocation exceeded the test budget."
+  },
+  {
+    "build": 8411,
+    "run": "VAL-8411-06",
+    "completed": "2026-12-08T21:23:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8412,
+    "run": "VAL-8412-02",
+    "completed": "2026-12-09T12:42:00Z",
+    "lab": "GPU Lab 03",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8413,
+    "run": "VAL-8413-08",
+    "completed": "2026-12-10T01:13:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8414,
+    "run": "VAL-8414-01",
+    "completed": "2026-12-10T16:41:00Z",
+    "lab": "GPU Lab 04",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "SKIP"
+    },
+    "decision": "READY",
+    "note": "The sleep bench was offline for maintenance."
+  },
+  {
+    "build": 8415,
+    "run": "VAL-8415-06",
+    "completed": "2026-12-11T06:45:00Z",
+    "lab": "GPU Lab 03",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8416,
+    "run": "VAL-8416-03",
+    "completed": "2026-12-11T21:25:00Z",
+    "lab": "GPU Lab 03",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "FAIL"
+    },
+    "decision": "BLOCKED",
+    "note": "The system woke, but the display stayed black after 15 seconds."
+  },
+  {
+    "build": 8417,
+    "run": "VAL-8417-08",
+    "completed": "2026-12-12T10:41:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8418,
+    "run": "VAL-8418-03",
+    "completed": "2026-12-13T01:06:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "FAIL",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "BLOCKED",
+    "note": "The Vulkan reference scene did not finish."
+  },
+  {
+    "build": 8419,
+    "run": "VAL-8419-03",
+    "completed": "2026-12-13T17:04:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  },
+  {
+    "build": 8420,
+    "run": "VAL-8420-02",
+    "completed": "2026-12-14T05:27:00Z",
+    "lab": "GPU Lab 01",
+    "statuses": {
+      "DRV-001": "PASS",
+      "DIS-002": "PASS",
+      "GFX-003": "PASS",
+      "GFX-004": "PASS",
+      "MED-005": "PASS",
+      "MEM-006": "PASS",
+      "CMP-007": "PASS",
+      "DIS-008": "PASS",
+      "PM-009": "PASS",
+      "PM-010": "PASS"
+    },
+    "decision": "READY",
+    "note": "All required tests passed."
+  }
+]
