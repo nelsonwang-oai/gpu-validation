@@ -12,6 +12,9 @@ class ReleaseGateTests(unittest.TestCase):
         self.required = policy["required"]
         self.all_pass = [dict(row, status="PASS") for row in self.results]
 
+    def test_saved_run_with_skipped_required_test_blocks_release(self):
+        self.assertFalse(ready_to_release(self.results, self.required))
+
     def test_all_required_pass(self):
         self.assertTrue(ready_to_release(self.all_pass, self.required))
 
