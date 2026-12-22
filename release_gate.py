@@ -21,7 +21,7 @@ def ready_to_release(results, required):
         if len(matches) != 1:
             return False
         status = matches[0].get("status")
-        passed = status != "FAIL"
+        passed = status == "PASS"
         if not passed:
             return False
     return True
